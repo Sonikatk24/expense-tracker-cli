@@ -1,0 +1,17 @@
+Sample data: 78 expenses over Sep-Nov 2026 (generated, seed=42)
+
+== Summary for 2026-11 ==
+Category     Total (INR)  Count   Share
+rent             6000.00      1   33.9%
+education        4090.35      5   23.1%
+shopping         2896.34      2   16.3%
+health           1859.56      3   10.5%
+other            1259.11      6    7.1%
+food             1179.88      7    6.7%
+travel            437.82      2    2.5%
+TOTAL           17723.06
+
+== Monthly totals (INR) ==
+2026-09    18991.74
+2026-10    18886.15
+2026-11    17723.06
